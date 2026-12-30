@@ -1,0 +1,20 @@
+[project]
+name = "attention-gate"
+version = "0.1.0"
+description = "Approval gate for AI agents that tightens itself when the human approver stops paying attention"
+requires-python = ">=3.12"
+dependencies = ["fastapi>=0.115", "uvicorn>=0.30"]
+
+[dependency-groups]
+dev = ["pytest>=8", "httpx>=0.27", "mypy>=1.11"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.mypy]
+strict = true
+packages = ["attention_gate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

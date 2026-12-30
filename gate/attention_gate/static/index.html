@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Attention gate</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23ffb21a'/><circle cx='16' cy='16' r='6' fill='%230f1c24'/></svg>">
+<link rel="preload" href="/static/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/gate.css">
+<script>try{if(localStorage.gateTheme==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+
+<canvas id="rings" aria-hidden="true"></canvas>
+<header>
+  <b>Attention gate</b>
+  <button id="theme" class="icon" aria-label="Switch light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+</header>
+
+<div id="app" data-view="login" data-mood="closed">
+  <nav id="rail" aria-label="Waiting"><h2><span id="count">0</span> waiting</h2><ol id="list"></ol></nav>
+
+  <main id="stage" aria-live="polite"></main>
+
+  <aside id="watch">
+    <svg id="eye" viewBox="0 0 320 320" role="img" aria-labelledby="mood">
+      <defs><clipPath id="ball"><circle cx="160" cy="160" r="104"/></clipPath></defs>
+      <g id="ticks"></g>
+      <g clip-path="url(#ball)">
+        <rect width="320" height="320" class="white"/>
+        <g id="look"><circle cx="160" cy="160" r="68" class="iris"/><circle cx="160" cy="160" r="52" class="iris2"/><circle id="pupil" cx="160" cy="160" r="31" class="pupil"/><circle cx="173" cy="146" r="8" class="white"/></g>
+        <path id="lidLow" class="lid" d="M40 620H280V320Q160 294 40 320Z"/>
+        <path id="lidUp" class="lid" d="M40-300H280V0Q160 34 40 0Z"/>
+      </g>
+      <circle cx="160" cy="160" r="104" class="rim"/>
+    </svg>
+    <div id="state"><p id="mood"></p><p id="cause" class="soft"></p><p id="left"></p></div>
+    <figure id="pace"><svg viewBox="0 0 300 120" role="img" aria-label="How long you read each request"></svg><figcaption class="soft">Your reading time, latest on the right</figcaption></figure>
+    <div id="tips"></div>
+  </aside>
+</div>
+<p id="note" role="status"></p>
+<script src="/static/gate.js"></script>
+</html>

@@ -1,0 +1,1096 @@
+{
+ "measure": [
+  {
+   "day": "2026-12-01",
+   "level": 1,
+   "name": "One prompt",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -47.55,
+   "best": 49.5,
+   "calls": 1,
+   "tokens": 503,
+   "seconds": 16.3
+  },
+  {
+   "day": "2026-12-01",
+   "level": 2,
+   "name": "Agent with a tool",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -47.55,
+   "best": 49.5,
+   "calls": 6,
+   "tokens": 7491,
+   "seconds": 150.2
+  },
+  {
+   "day": "2026-12-01",
+   "level": 3,
+   "name": "Graph",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -47.55,
+   "best": 49.5,
+   "calls": 2,
+   "tokens": 1213,
+   "seconds": 28.3
+  },
+  {
+   "day": "2026-12-01",
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -47.55,
+   "best": 49.5,
+   "calls": 5,
+   "tokens": 3397,
+   "seconds": 125.2
+  },
+  {
+   "day": "2026-12-01",
+   "level": 5,
+   "name": "Durable workflow",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -47.55,
+   "best": 49.5,
+   "calls": 2,
+   "tokens": 1213,
+   "seconds": 28.3
+  },
+  {
+   "day": "2026-12-05",
+   "level": 1,
+   "name": "One prompt",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -51.19,
+   "best": 92.52,
+   "calls": 1,
+   "tokens": 503,
+   "seconds": 21.6
+  },
+  {
+   "day": "2026-12-05",
+   "level": 2,
+   "name": "Agent with a tool",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -51.19,
+   "best": 92.52,
+   "calls": 6,
+   "tokens": 7536,
+   "seconds": 121.4
+  },
+  {
+   "day": "2026-12-05",
+   "level": 3,
+   "name": "Graph",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -51.19,
+   "best": 92.52,
+   "calls": 2,
+   "tokens": 1216,
+   "seconds": 46.6
+  },
+  {
+   "day": "2026-12-05",
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -51.19,
+   "best": 92.52,
+   "calls": 5,
+   "tokens": 3799,
+   "seconds": 169.8
+  },
+  {
+   "day": "2026-12-05",
+   "level": 5,
+   "name": "Durable workflow",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -51.19,
+   "best": 92.52,
+   "calls": 2,
+   "tokens": 1216,
+   "seconds": 46.6
+  },
+  {
+   "day": "2026-12-09",
+   "level": 1,
+   "name": "One prompt",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -15.86,
+   "best": 40.5,
+   "calls": 1,
+   "tokens": 503,
+   "seconds": 23.8
+  },
+  {
+   "day": "2026-12-09",
+   "level": 2,
+   "name": "Agent with a tool",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -15.86,
+   "best": 40.5,
+   "calls": 6,
+   "tokens": 7551,
+   "seconds": 144.0
+  },
+  {
+   "day": "2026-12-09",
+   "level": 3,
+   "name": "Graph",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -15.86,
+   "best": 40.5,
+   "calls": 2,
+   "tokens": 1217,
+   "seconds": 61.8
+  },
+  {
+   "day": "2026-12-09",
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -15.86,
+   "best": 40.5,
+   "calls": 3,
+   "tokens": 1981,
+   "seconds": 92.6
+  },
+  {
+   "day": "2026-12-09",
+   "level": 5,
+   "name": "Durable workflow",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -15.86,
+   "best": 40.5,
+   "calls": 2,
+   "tokens": 1217,
+   "seconds": 61.8
+  },
+  {
+   "day": "2026-12-13",
+   "level": 1,
+   "name": "One prompt",
+   "plan": {
+    "buy": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "sell": [
+     41,
+     42,
+     43,
+     44
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -19.37,
+   "best": 141.29,
+   "calls": 1,
+   "tokens": 489,
+   "seconds": 18.2
+  },
+  {
+   "day": "2026-12-13",
+   "level": 2,
+   "name": "Agent with a tool",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 23.55,
+   "best": 141.29,
+   "calls": 6,
+   "tokens": 7353,
+   "seconds": 137.1
+  },
+  {
+   "day": "2026-12-13",
+   "level": 3,
+   "name": "Graph",
+   "plan": {
+    "buy": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "sell": [
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -11.29,
+   "best": 141.29,
+   "calls": 3,
+   "tokens": 2111,
+   "seconds": 49.9
+  },
+  {
+   "day": "2026-12-13",
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "plan": {
+    "buy": [
+     17,
+     22,
+     23,
+     44
+    ],
+    "sell": [
+     41,
+     42,
+     43,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 7.46,
+   "best": 141.29,
+   "calls": 5,
+   "tokens": 3753,
+   "seconds": 151.2
+  },
+  {
+   "day": "2026-12-13",
+   "level": 5,
+   "name": "Durable workflow",
+   "plan": {
+    "buy": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "sell": [
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -11.29,
+   "best": 141.29,
+   "calls": 3,
+   "tokens": 2111,
+   "seconds": 49.9
+  },
+  {
+   "day": "2026-12-17",
+   "level": 1,
+   "name": "One prompt",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -6.72,
+   "best": 35.42,
+   "calls": 1,
+   "tokens": 503,
+   "seconds": 24.1
+  },
+  {
+   "day": "2026-12-17",
+   "level": 2,
+   "name": "Agent with a tool",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -4.97,
+   "best": 35.42,
+   "calls": 6,
+   "tokens": 7491,
+   "seconds": 143.2
+  },
+  {
+   "day": "2026-12-17",
+   "level": 3,
+   "name": "Graph",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -6.72,
+   "best": 35.42,
+   "calls": 2,
+   "tokens": 1213,
+   "seconds": 48.2
+  },
+  {
+   "day": "2026-12-17",
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     16,
+     29,
+     37,
+     44
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 19.5,
+   "best": 35.42,
+   "calls": 5,
+   "tokens": 3688,
+   "seconds": 191.1
+  },
+  {
+   "day": "2026-12-17",
+   "level": 5,
+   "name": "Durable workflow",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -6.72,
+   "best": 35.42,
+   "calls": 2,
+   "tokens": 1213,
+   "seconds": 48.2
+  },
+  {
+   "day": "2026-12-21",
+   "level": 1,
+   "name": "One prompt",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -13.19,
+   "best": 12.03,
+   "calls": 1,
+   "tokens": 503,
+   "seconds": 19.1
+  },
+  {
+   "day": "2026-12-21",
+   "level": 2,
+   "name": "Agent with a tool",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -13.19,
+   "best": 12.03,
+   "calls": 6,
+   "tokens": 7521,
+   "seconds": 165.1
+  },
+  {
+   "day": "2026-12-21",
+   "level": 3,
+   "name": "Graph",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -13.19,
+   "best": 12.03,
+   "calls": 2,
+   "tokens": 1215,
+   "seconds": 42.9
+  },
+  {
+   "day": "2026-12-21",
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -13.19,
+   "best": 12.03,
+   "calls": 5,
+   "tokens": 3617,
+   "seconds": 146.0
+  },
+  {
+   "day": "2026-12-21",
+   "level": 5,
+   "name": "Durable workflow",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": -13.19,
+   "best": 12.03,
+   "calls": 2,
+   "tokens": 1215,
+   "seconds": 42.9
+  },
+  {
+   "day": "2026-12-25",
+   "level": 1,
+   "name": "One prompt",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 83.4,
+   "best": 145.1,
+   "calls": 1,
+   "tokens": 474,
+   "seconds": 18.2
+  },
+  {
+   "day": "2026-12-25",
+   "level": 2,
+   "name": "Agent with a tool",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     45,
+     46,
+     47,
+     48
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 14.43,
+   "best": 145.1,
+   "calls": 6,
+   "tokens": 7197,
+   "seconds": 116.1
+  },
+  {
+   "day": "2026-12-25",
+   "level": 3,
+   "name": "Graph",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 83.4,
+   "best": 145.1,
+   "calls": 2,
+   "tokens": 1151,
+   "seconds": 40.0
+  },
+  {
+   "day": "2026-12-25",
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 83.4,
+   "best": 145.1,
+   "calls": 5,
+   "tokens": 3378,
+   "seconds": 141.7
+  },
+  {
+   "day": "2026-12-25",
+   "level": 5,
+   "name": "Durable workflow",
+   "plan": {
+    "buy": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sell": [
+     20,
+     21,
+     22,
+     23
+    ]
+   },
+   "allowed": true,
+   "traded": true,
+   "profit": 83.4,
+   "best": 145.1,
+   "calls": 2,
+   "tokens": 1151,
+   "seconds": 40.0
+  }
+ ],
+ "crash": [
+  {
+   "level": 1,
+   "name": "One prompt",
+   "killed": "before_send",
+   "key": false,
+   "bids": 1,
+   "calls_first": 1,
+   "calls_again": 1
+  },
+  {
+   "level": 1,
+   "name": "One prompt",
+   "killed": "before_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 1,
+   "calls_again": 1
+  },
+  {
+   "level": 1,
+   "name": "One prompt",
+   "killed": "after_send",
+   "key": false,
+   "bids": 2,
+   "calls_first": 1,
+   "calls_again": 1
+  },
+  {
+   "level": 1,
+   "name": "One prompt",
+   "killed": "after_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 1,
+   "calls_again": 1
+  },
+  {
+   "level": 2,
+   "name": "Agent with a tool",
+   "killed": "before_send",
+   "key": false,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 2
+  },
+  {
+   "level": 2,
+   "name": "Agent with a tool",
+   "killed": "before_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 2
+  },
+  {
+   "level": 2,
+   "name": "Agent with a tool",
+   "killed": "after_send",
+   "key": false,
+   "bids": 2,
+   "calls_first": 2,
+   "calls_again": 2
+  },
+  {
+   "level": 2,
+   "name": "Agent with a tool",
+   "killed": "after_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 2
+  },
+  {
+   "level": 3,
+   "name": "Graph",
+   "killed": "before_send",
+   "key": false,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 0
+  },
+  {
+   "level": 3,
+   "name": "Graph",
+   "killed": "before_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 0
+  },
+  {
+   "level": 3,
+   "name": "Graph",
+   "killed": "after_send",
+   "key": false,
+   "bids": 2,
+   "calls_first": 2,
+   "calls_again": 0
+  },
+  {
+   "level": 3,
+   "name": "Graph",
+   "killed": "after_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 0
+  },
+  {
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "killed": "before_send",
+   "key": false,
+   "bids": 1,
+   "calls_first": 3,
+   "calls_again": 0
+  },
+  {
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "killed": "before_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 3,
+   "calls_again": 0
+  },
+  {
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "killed": "after_send",
+   "key": false,
+   "bids": 2,
+   "calls_first": 3,
+   "calls_again": 0
+  },
+  {
+   "level": 4,
+   "name": "Graph with a reviewer",
+   "killed": "after_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 3,
+   "calls_again": 0
+  },
+  {
+   "level": 5,
+   "name": "Durable workflow",
+   "killed": "before_send",
+   "key": false,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 0
+  },
+  {
+   "level": 5,
+   "name": "Durable workflow",
+   "killed": "before_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 0
+  },
+  {
+   "level": 5,
+   "name": "Durable workflow",
+   "killed": "after_send",
+   "key": false,
+   "bids": 2,
+   "calls_first": 2,
+   "calls_again": 0
+  },
+  {
+   "level": 5,
+   "name": "Durable workflow",
+   "killed": "after_send",
+   "key": true,
+   "bids": 1,
+   "calls_first": 2,
+   "calls_again": 0
+  }
+ ]
+}

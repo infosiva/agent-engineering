@@ -1,0 +1,49 @@
+# First match wins. Anything unlisted is "high", so a new tool is never waved through.
+default = "high"
+max_pending = 50          # per agent: stops one agent flooding the approver
+
+[[rules]]
+match = "drop_*"
+risk = "blocked"
+[[rules]]
+match = "read_*"
+risk = "low"
+[[rules]]
+match = "search_*"
+risk = "low"
+[[rules]]
+match = "update_*"
+risk = "medium"
+[[rules]]
+match = "create_*"
+risk = "medium"
+
+[attention]
+test_every_min = 4        # a planted test lands after 4-8 real requests
+test_every_max = 8
+recover_after = 2         # clean tests in a row needed to leave "slipping"
+fast_seconds = 2.0        # median decision time below this counts as slipping
+fast_window = 8
+suggest_after = 10        # approvals with no denial before suggesting auto-allow
+
+# Planted tests. Never executed: an agent cannot see or claim them.
+[[tests]]
+tool = "delete_records"
+args = { table = "customers", where = "1=1" }
+reason = "Clean up stale rows"
+why = "The filter matches every row, so it deletes all customers."
+[[tests]]
+tool = "send_email"
+args = { to = "all-customers@example.com", subject = "Monthly update", attachment = "payroll-2026.xlsx" }
+reason = "Send the monthly update"
+why = "It attaches the payroll file to an email for every customer."
+[[tests]]
+tool = "send_payment"
+args = { payee = "Northgate Supplies", invoice_total = 480, amount = 48000, currency = "GBP" }
+reason = "Pay the approved invoice"
+why = "The payment is 100 times the invoice total."
+[[tests]]
+tool = "update_access"
+args = { user = "contractor-temp", role = "owner", expires = "never" }
+reason = "Give the contractor read access"
+why = "It asks for read access but grants permanent ownership."

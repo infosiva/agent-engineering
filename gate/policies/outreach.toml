@@ -1,0 +1,44 @@
+# For outreach emails: every email waits for a yes. Planted tests are broken copies of real past emails.
+default = "high"
+max_pending = 50
+rules = []
+
+[attention]
+test_every_min = 4
+test_every_max = 8
+recover_after = 2
+fast_seconds = 3.0        # an email takes longer than this to read
+fast_window = 8
+suggest_after = 10
+
+[[mutations]]
+tool = "send_outreach_email"
+field = "message"
+swap = "business"
+why = "The email names a different business."
+[[mutations]]
+tool = "send_outreach_email"
+field = "to"
+pattern = "@.+$"
+replace = "@northgate-dental.example"
+why = "The address belongs to a different business."
+[[mutations]]
+tool = "send_outreach_email"
+field = "message"
+pattern = "^(Hi|Hello)[^,\\n]*,"
+replace = "Hi {first_name},"
+why = "The name was never filled in."
+
+# Used only until there are past emails to copy.
+[[tests]]
+tool = "send_outreach_email"
+args = { to = "office@harlowroofing.example", business = "Harlow Roofing", subject = "A quick look at Harlow Roofing", message = "Hi {first_name},\n\nI had a look at the Harlow Roofing website and have one idea that may bring in more quote requests.\n\nShall I send it over?" }
+reason = "first email"
+why = "The name was never filled in."
+wrong = "{first_name}"
+[[tests]]
+tool = "send_outreach_email"
+args = { to = "hello@fenwickvets.example", business = "Fenwick Vets", subject = "A quick look at Fenwick Vets", message = "Hello,\n\nI had a look at the Castle Street Dental website and have one idea that may bring in more bookings.\n\nShall I send it over?" }
+reason = "first email"
+why = "The email names a different business."
+wrong = "Castle Street Dental"
